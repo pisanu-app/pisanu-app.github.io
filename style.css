@@ -115,6 +115,8 @@ ul { padding: 0; list-style: none; }
 }
 .apps article > p { margin-top: .6rem; }
 .apps .get { margin-top: auto; padding-top: 1.25rem; font-size: 1rem; color: var(--soft); }
+.apps .button { margin-top: auto; }
+.apps article > p:has(+ .button) { margin-bottom: 1.25rem; }
 .langs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
 .langs a {
   display: block; padding: .55rem 1rem; border-radius: 99rem; border: 2px solid var(--link);
