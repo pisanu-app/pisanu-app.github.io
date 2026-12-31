@@ -92,13 +92,12 @@ ul { padding: 0; list-style: none; }
 .words li:nth-child(1)::before { background: #ffa63d; }
 .words li:nth-child(2)::before { background: #40cdb8; }
 .words li:nth-child(3)::before { background: #ff87ad; }
-.button, .soon {
+.button {
   display: inline-block; margin-top: 1.75rem; padding: .85rem 1.6rem;
   border-radius: 99rem; font-weight: 600;
 }
 .button { background: #6a3df0; color: #fff; text-decoration: none; }
 .button:hover { background: #4a22c4; }
-.soon { border: 2px solid currentColor; }
 .small { font-size: 1rem; margin-top: 1rem; }
 .small a { display: inline-block; padding-block: .4rem; margin-right: 1.25rem; }
 .phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; align-self: center; }
